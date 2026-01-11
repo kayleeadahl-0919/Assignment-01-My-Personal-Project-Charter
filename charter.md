@@ -9,7 +9,7 @@
 \#\# Potential Challenges  
 \- Balancing coursework with \_career work, family, and other responsibilities\_.  
 \- Remembering correct \*\*Markdown\*\* syntax as I continue learning.  
-\- Gaining confidence using \*\*Github\*\* and related tools consistently.  
+\- Gaining confidence using \*\*GitHub\*\* and related tools consistently.  
 \- Adjusting to new technical concepts and understanding assignment requirements, while also applying them correctly and in a timely-manner. 
 
 You can view my GitHub profile here:  
